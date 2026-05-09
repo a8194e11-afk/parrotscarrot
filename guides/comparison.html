@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三种鹦鹉对比 — Parrots & Carrots</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../article.css">
+    <link rel="stylesheet" href="../radar.css">
+</head>
+<body>
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="../guides.html" class="active">Guides</a>
+        <a href="../about.html">About</a>
+    </nav>
+    <article>
+        <header class="article-header">
+            <h1>虎皮 vs 玄凤 vs 牡丹</h1>
+            <p class="subtitle">三种热门鹦鹉六维对比</p>
+        </header>
+
+        <p class="lead">不知道选哪种鸟？这张雷达图帮你一目了然。每个维度 1–5 分，分数越高代表该项越"强"（噪音和饲养难度越高 = 越难搞）。</p>
+
+        <div class="radar-container">
+            <svg viewBox="0 0 400 380" class="radar-chart">
+                <!-- Grid hexagons (center 200,190 radius 130/87/43) -->
+                <polygon class="radar-grid" points="200,60 313,125 313,255 200,320 87,255 87,125" />
+                <polygon class="radar-grid" points="200,103 275,147 275,233 200,277 125,233 125,147" />
+                <polygon class="radar-grid" points="200,147 238,168 238,212 200,233 162,212 162,168" />
+
+                <!-- Axis lines -->
+                <line class="radar-axis" x1="200" y1="60" x2="200" y2="320" />
+                <line class="radar-axis" x1="87" y1="125" x2="313" y2="255" />
+                <line class="radar-axis" x1="87" y1="255" x2="313" y2="125" />
+
+                <!-- Data: Budgie — 噪音2 亲人3 空间2 寿命2 难度2 互动3 -->
+                <polygon class="radar-data budgie" points="200,138 268,151 245,216 200,242 155,216 132,151" />
+
+                <!-- Data: Cockatiel — 噪音3 亲人5 空间4 寿命5 难度3 互动5 -->
+                <polygon class="radar-data cockatiel" points="200,112 313,125 290,242 200,320 132,229 87,125" />
+
+                <!-- Data: Lovebird — 噪音4 亲人2 空间2 寿命3 难度4 互动3 -->
+                <polygon class="radar-data lovebird" points="200,86 245,164 245,216 200,268 110,242 132,151" />
+
+                <!-- Axis labels -->
+                <text x="200" y="45" class="radar-label">噪音</text>
+                <text x="330" y="122" class="radar-label">亲人程度</text>
+                <text x="330" y="262" class="radar-label">空间需求</text>
+                <text x="200" y="345" class="radar-label">寿命</text>
+                <text x="62" y="262" class="radar-label">饲养难度</text>
+                <text x="62" y="122" class="radar-label">互动性</text>
+            </svg>
+
+            <div class="radar-legend">
+                <span class="legend-item budgie">虎皮鹦鹉</span>
+                <span class="legend-item cockatiel">玄凤鹦鹉</span>
+                <span class="legend-item lovebird">牡丹鹦鹉</span>
+            </div>
+        </div>
+
+        <section class="comparison-table">
+            <h2>详细数据对比</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th></th>
+                            <th>虎皮鹦鹉</th>
+                            <th>玄凤鹦鹉</th>
+                            <th>牡丹鹦鹉</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>体长</td>
+                            <td>18–20cm</td>
+                            <td>30–33cm</td>
+                            <td>13–17cm</td>
+                        </tr>
+                        <tr>
+                            <td>体重</td>
+                            <td>30–40g</td>
+                            <td>80–100g</td>
+                            <td>40–60g</td>
+                        </tr>
+                        <tr>
+                            <td>寿命</td>
+                            <td>7–13 年</td>
+                            <td>15–25 年</td>
+                            <td>10–15 年</td>
+                        </tr>
+                        <tr>
+                            <td>笼子最小尺寸</td>
+                            <td>40×35×50cm</td>
+                            <td>50×40×60cm</td>
+                            <td>40×35×50cm</td>
+                        </tr>
+                        <tr>
+                            <td>日食量</td>
+                            <td>8–10g</td>
+                            <td>15–20g</td>
+                            <td>10–15g</td>
+                        </tr>
+                        <tr>
+                            <td>噪音水平</td>
+                            <td>低–中</td>
+                            <td>中–高（公鸟爱唱）</td>
+                            <td>中–高（尖锐频繁）</td>
+                        </tr>
+                        <tr>
+                            <td>咬合力</td>
+                            <td>轻微</td>
+                            <td>中等</td>
+                            <td>强（会见血）</td>
+                        </tr>
+                        <tr>
+                            <td>亲人难度</td>
+                            <td>容易</td>
+                            <td>容易（需时间）</td>
+                            <td>较难（需耐心）</td>
+                        </tr>
+                        <tr>
+                            <td>学说话/口哨</td>
+                            <td>少数公鸟可学</td>
+                            <td>公鸟擅长口哨</td>
+                            <td>基本不会</td>
+                        </tr>
+                        <tr>
+                            <td>适合人群</td>
+                            <td>新手首选、空间有限</td>
+                            <td>有时间陪伴、想要互动</td>
+                            <td>有经验、能接受被咬</td>
+                        </tr>
+                        <tr>
+                            <td>特别注意</td>
+                            <td>控制繁殖</td>
+                            <td>夜惊防护、控油料</td>
+                            <td>合笼攻击性、繁殖欲强</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>详细饲养攻略</h2>
+            <ul class="related-links">
+                <li><a href="budgie-care-101.html">虎皮鹦鹉饲养终极全攻略</a></li>
+                <li><a href="cockatiel-care-101.html">玄凤鹦鹉饲养全攻略</a></li>
+                <li><a href="lovebird-care-101.html">牡丹鹦鹉饲养全攻略</a></li>
+            </ul>
+        </section>
+    </article>
+    <footer>Made with care in Melbourne</footer>
+</body>
+</html>
